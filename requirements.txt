@@ -1,0 +1,11 @@
+# App
+streamlit>=1.40
+plotly>=5.20
+
+# Data + ML. scikit-learn and xgboost are pinned to the versions the saved models in
+# models/*.pkl were trained with; pickled models are not guaranteed to load on other versions.
+numpy>=2.0
+pandas>=2.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib>=1.3
